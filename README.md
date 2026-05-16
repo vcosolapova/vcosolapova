@@ -93,8 +93,8 @@ If you are building a security or data product and you need someone who can own 
 
 <div align="center">
 
-*Available for Technical PM roles in security, data governance, and enterprise SaaS*
+*Available for Product Manager, Technical Product Manager, and Frontend Engineer roles at early stage companies across any space*
 
-[![Let’s connect](https://img.shields.io/badge/Let's%20Connect-Open%20to%20Opportunities-22C55E?style=for-the-badge)](https://www.linkedin.com/in/valeria-cosolapova)
+[![Let's connect](https://img.shields.io/badge/Let's%20Connect-Open%20to%20Opportunities-22C55E?style=for-the-badge)](https://www.linkedin.com/in/valeria-cosolapova)
 
 </div>
